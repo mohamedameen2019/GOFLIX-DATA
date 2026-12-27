@@ -7,5 +7,14 @@
     "episodeUrl": "9ERl53JhbEU6NGYZVj9JNeQDRQMtD4miGX7mlLzWX9ZDLDVb7LR35oyOUrlduhbpf0p8HtDXalbqzVOA+SRH0ZwPMVv3MFUfQfHUmgAvVz8=",
     "sub": "on",
     "autoAdd": true
+  },
+  {
+    "id": "bingeapi",
+    "name": "BingeAPI",
+    "domain_id": "",
+    "movieUrl": "I7xrUouvVHVGaZURHHA7PJJOvKYR23jtvimNWF7HfnUBVq/sAowiw0JfwEsoouF9",
+    "episodeUrl": "I7xrUouvVHVGaZURHHA7PIPm1JzDDZ/cOj3E4GpItkbHGVpvd/7K+YpuDGE4FzYyi86OKeZZZ6paQvIoU0F3RQ==",
+    "sub": "off",
+    "autoAdd": true
   }
 ]
