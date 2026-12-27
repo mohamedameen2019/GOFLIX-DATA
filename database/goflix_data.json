@@ -59980,6 +59980,11 @@
         "domain_id": "fasel",
         "sub": "off",
         "url": "sGWdnSu60bp+g4sQ3d+npcDO6qWKusL6/Oz40Kovf6TZTP2Xd5n+NFx+pTX5FtpwK+LDN6gst0woqW4ommwEB3AN3e/RoQlTcV2AFw7Mk3A="
+      },
+      {
+        "domain_id": "bingeapi",
+        "sub": "on",
+        "url": "EUhpr+ZH0rKPQLJhJj+V78dn6FCt9HQK5qVfSWOOV0s="
       }
     ]
   },
