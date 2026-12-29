@@ -6,13 +6,6 @@
     "user_agent": "",
     "download": false
   },
-  "starcima": {
-    "name": "starcima",
-    "url": "AaruH+XmUxTbmLxJI87qa42n9GdW28hlpC+Hu0MREpI=",
-    "referer": "",
-    "user_agent": "",
-    "download": false
-  },
   "ak": {
     "name": "ak",
     "url": "dKmo5w896tqXZGKESaAOmstgWamgQGxCfCeY+EFxoxk=",
@@ -41,13 +34,6 @@
     "user_agent": "",
     "download": false
   },
-  "ahwaktv": {
-    "name": "ahwaktv",
-    "url": "hHGu5jOKVnfrfccyxUiEbNQRJxjDJmGI0lcwG7FIggw=",
-    "referer": "",
-    "user_agent": "",
-    "download": false
-  },
   "bingeapi": {
     "name": "bingeapi",
     "url": "I7xrUouvVHVGaZURHHA7PFrEIJtWt5ml8tGcCsixXVw=",
@@ -55,10 +41,31 @@
     "user_agent": "",
     "download": false
   },
-  "royal": {
-    "name": "royal",
-    "url": "zmFdwDXKNPDPvzAiZYYsNpFgt2e0bAi0H9g4DpHUlSw=",
-    "referer": "pQLSyB1MYize4Wy8sCB7JC/m6AOHUOlkJXpmeA5pAdE=",
+  "cinesrc": {
+    "name": "cinesrc",
+    "url": "iB8MYf6YsbTMLKAhGMC3wqUaRh0ArwgDQ6cY4lxwCyg=",
+    "referer": "",
+    "user_agent": "",
+    "download": false
+  },
+  "vidfast": {
+    "name": "vidfast",
+    "url": "61Pe/nS1/aofGYBf4Y3oYaKVxhFF5z21u5JrRpACedA=",
+    "referer": "",
+    "user_agent": "",
+    "download": false
+  },
+  "vidsrc": {
+    "name": "vidsrc",
+    "url": "MTS8nWDucA7ohqzQDAp0kpWj44t1YKLaO6Enz/SUhno=",
+    "referer": "",
+    "user_agent": "",
+    "download": false
+  },
+  "viduki": {
+    "name": "viduki",
+    "url": "Jwl1DE39wBr2uoLlTCZ1dFU8ABv/IIC6fhFbVYtaUTU=",
+    "referer": "",
     "user_agent": "",
     "download": false
   }
