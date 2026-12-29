@@ -52,5 +52,23 @@
     "episodeUrl": "iB8MYf6YsbTMLKAhGMC3wugWftVIIRp5gnJwRz3L4UkBmvHVcy/0Gp9WsBwwSJDN9qWv4e8mp+9n6pkE3l+E/g==",
     "sub": "on",
     "autoAdd": true
+  },
+  {
+    "id": "autoembed",
+    "name": "AutoEmbed",
+    "domain_id": "",
+    "movieUrl": "2dcr85dxfTx+8VywXyi0bq4gsiQf59bdbX6ROovFUjsmvr5T8GLByaZuuRGMI4El",
+    "episodeUrl": "2dcr85dxfTx+8VywXyi0bhtotGgAu4bpgVc58ec2vE/thVOb6yZXfAukuoge4HNzqgrX+v+yXKA7DzF2GYKWnw==",
+    "sub": "on",
+    "autoAdd": true
+  },
+  {
+    "id": "vidstorm",
+    "name": "VidStorm",
+    "domain_id": "",
+    "movieUrl": "eFUWOy1GmIoFFdNiX5EUJ373/uSH5b9WRnZ1xID6qFdXSEpiK//fQNTUruI5EkLu",
+    "episodeUrl": "eFUWOy1GmIoFFdNiX5EUJ4H9XFSTL2GTVsUbtQPaS4vFYrwbVtmN4q1bq4UUOfLqh5nLEU/fE7zBOA9C5SK2aQ==",
+    "sub": "on",
+    "autoAdd": true
   }
 ]
