@@ -18,6 +18,15 @@
     "autoAdd": true
   },
   {
+    "id": "autoembed",
+    "name": "AutoEmbed",
+    "domain_id": "",
+    "movieUrl": "2dcr85dxfTx+8VywXyi0bq4gsiQf59bdbX6ROovFUjsmvr5T8GLByaZuuRGMI4El",
+    "episodeUrl": "2dcr85dxfTx+8VywXyi0bhtotGgAu4bpgVc58ec2vE/thVOb6yZXfAukuoge4HNzqgrX+v+yXKA7DzF2GYKWnw==",
+    "sub": "on",
+    "autoAdd": true
+  },
+  {
     "id": "viduki",
     "name": "Viduki",
     "domain_id": "",
@@ -50,15 +59,6 @@
     "domain_id": "",
     "movieUrl": "iB8MYf6YsbTMLKAhGMC3wvCq9Dh2OrpKSQvYwR5CNxpGz59cbmSdrItek5eqEy1T",
     "episodeUrl": "iB8MYf6YsbTMLKAhGMC3wugWftVIIRp5gnJwRz3L4UkBmvHVcy/0Gp9WsBwwSJDN9qWv4e8mp+9n6pkE3l+E/g==",
-    "sub": "on",
-    "autoAdd": true
-  },
-  {
-    "id": "autoembed",
-    "name": "AutoEmbed",
-    "domain_id": "",
-    "movieUrl": "2dcr85dxfTx+8VywXyi0bq4gsiQf59bdbX6ROovFUjsmvr5T8GLByaZuuRGMI4El",
-    "episodeUrl": "2dcr85dxfTx+8VywXyi0bhtotGgAu4bpgVc58ec2vE/thVOb6yZXfAukuoge4HNzqgrX+v+yXKA7DzF2GYKWnw==",
     "sub": "on",
     "autoAdd": true
   },
