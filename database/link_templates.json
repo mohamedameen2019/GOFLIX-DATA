@@ -16,41 +16,5 @@
     "episodeUrl": "I7xrUouvVHVGaZURHHA7PIPm1JzDDZ/cOj3E4GpItkbHGVpvd/7K+YpuDGE4FzYyi86OKeZZZ6paQvIoU0F3RQ==",
     "sub": "on",
     "autoAdd": true
-  },
-  {
-    "id": "viduki",
-    "name": "Viduki",
-    "domain_id": "",
-    "movieUrl": "Jwl1DE39wBr2uoLlTCZ1dJ/5BVx+LeXON5/V2ZDo/+EWSCtlVL0tN6sOUu2VOYt/",
-    "episodeUrl": "Jwl1DE39wBr2uoLlTCZ1dEgbgebc3O1owb7AG40XvjALL+g2KfZ40KctrHguOemqUu8AfmD02X3ZCAc++Jjdvg==",
-    "sub": "off",
-    "autoAdd": true
-  },
-  {
-    "id": "vidsrc-pk",
-    "name": "VidSrc.pk",
-    "domain_id": "",
-    "movieUrl": "MTS8nWDucA7ohqzQDAp0kk6Am0VnIQa8U9gWYB6GRTJIzF9Sm2ivErDvurcH+z3e",
-    "episodeUrl": "MTS8nWDucA7ohqzQDAp0khrmCk+z2UaBZzZf1ilGnbw/vAaKqccuShxNlC7aOguOYtdcH09uyz4j7fLqdtgzbQ==",
-    "sub": "off",
-    "autoAdd": true
-  },
-  {
-    "id": "vidfast",
-    "name": "VidFast",
-    "domain_id": "",
-    "movieUrl": "61Pe/nS1/aofGYBf4Y3oYVyeLvPMumq7C9+kTf0UDhV6To/GY4qlIt6x2FtOsJPt",
-    "episodeUrl": "61Pe/nS1/aofGYBf4Y3oYRumqYVI/yEBoJOjpbYCt3Mc88/dAxskwjrBL8h15neN49qH2eWk6YuZuFOVKH7YFA==",
-    "sub": "off",
-    "autoAdd": true
-  },
-  {
-    "id": "cinesrc",
-    "name": "CineSrc",
-    "domain_id": "",
-    "movieUrl": "iB8MYf6YsbTMLKAhGMC3wvCq9Dh2OrpKSQvYwR5CNxpGz59cbmSdrItek5eqEy1T",
-    "episodeUrl": "iB8MYf6YsbTMLKAhGMC3wugWftVIIRp5gnJwRz3L4UkBmvHVcy/0Gp9WsBwwSJDN9qWv4e8mp+9n6pkE3l+E/g==",
-    "sub": "off",
-    "autoAdd": true
   }
 ]
