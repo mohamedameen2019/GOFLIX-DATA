@@ -34,6 +34,13 @@
     "user_agent": "",
     "download": false
   },
+  "autoembed": {
+    "name": "autoembed",
+    "url": "2dcr85dxfTx+8VywXyi0btivn/vMs/f46vVQ3eGedOA=",
+    "referer": "",
+    "user_agent": "",
+    "download": false
+  },
   "bingeapi": {
     "name": "bingeapi",
     "url": "I7xrUouvVHVGaZURHHA7PFrEIJtWt5ml8tGcCsixXVw=",
@@ -58,6 +65,13 @@
   "vidsrc": {
     "name": "vidsrc",
     "url": "MTS8nWDucA7ohqzQDAp0kpWj44t1YKLaO6Enz/SUhno=",
+    "referer": "",
+    "user_agent": "",
+    "download": false
+  },
+  "vidstorm": {
+    "name": "vidstorm",
+    "url": "eFUWOy1GmIoFFdNiX5EUJ6641XJNVeY3tu6y2OFq+/Q=",
     "referer": "",
     "user_agent": "",
     "download": false
