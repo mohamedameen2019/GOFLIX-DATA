@@ -60397,20 +60397,34 @@
         "url": "7oW49DEj/muiNUuaIobYhsiTEgBUwutCfP/VRda41ng="
       },
       {
+        "domain_id": "viduki",
         "sub": "on",
-        "url": "Jwl1DE39wBr2uoLlTCZ1dDYaxlkshg2IkW2j8Rz7mbdeI4HpgHrExgu+zDPkcV52"
+        "url": "hup0q/MxnO6V7tbNjxkeJEhK5OBdIwZBAVRpoOVnZSw="
       },
       {
+        "domain_id": "vidsrc",
         "sub": "on",
-        "url": "MTS8nWDucA7ohqzQDAp0kpxeMIKzV0dLJR7xWOq1MVo+l9EeIEYz3pjRzamt5wuG"
+        "url": "vTuF+n5gtyydnC8ILyEbkvvhu+HNGSTIX7A3Mrp84cY="
       },
       {
+        "domain_id": "vidfast",
         "sub": "on",
-        "url": "61Pe/nS1/aofGYBf4Y3oYVyeLvPMumq7C9+kTf0UDhXDsz11WDfGl7lptbNGO++p"
+        "url": "pkkal+BdgnKrpzeQocpHSO5aIUpmO4Opb9rffLncWKo="
       },
       {
+        "domain_id": "cinesrc",
         "sub": "on",
-        "url": "iB8MYf6YsbTMLKAhGMC3wlPqGHDxeqFidhT/ns14iIDkA5xbfuA0Znz2nMoTOW7H"
+        "url": "7oW49DEj/muiNUuaIobYhsiTEgBUwutCfP/VRda41ng="
+      },
+      {
+        "domain_id": "autoembed",
+        "sub": "on",
+        "url": "9+miBWKjUL0Zy2nq3jyhYRHLwZIA33VQOmcV2rYG22Q="
+      },
+      {
+        "domain_id": "vidstorm",
+        "sub": "on",
+        "url": "pkkal+BdgnKrpzeQocpHSO5aIUpmO4Opb9rffLncWKo="
       },
       {
         "domain_id": "ak",
