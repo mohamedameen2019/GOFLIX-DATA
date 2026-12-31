@@ -60649,6 +60649,7 @@
     "translation language": "HnG6gyknwQd0Xek+k2lbnw==",
     "info": "a2s4p9TVD5gyUJHP5Uk1kn+iu8T9WBYS/gJLMHYaQt8TSaCkeF8i2T1CwvUz+Ltkt1rpnutLSTwnedYLP/q2EGi8yekEsulopXUA3RPyAD1DW0e2n6Gq2Rgd2O2PQlulLRY6s785d8YbUWtyW6c2UdIFj6P4J3SZ6MaeWv/rOkQgYHh1djVeNJmX0dnS3q7sXkJs/g+YCroNIRwRG3UdIXI1GpISzBu9nCgv0eLqgfc=",
     "imdb": "+2iaCPwW9gO5V+xZMdAeORywyvcEMoiLgl+fs1md4xee+nPCY7zSYSfqzwPPnySs",
+    "tmdb": "kmw8lO7eph4W7GwCUjH+q2GsXYVcBRW303hLem7jynnHXDd3kay5cg/6eP4ZnyytBU6n6UB7D4b+Q2TdDllAeA==",
     "trailer": "WvvaStoYM/HNPxduu8VzFruZDDnus16n2GXVmct8euv5MAZT0w1L0m2bUxF4l8Bq",
     "subtitles": {
       "ar": "W9A+jItRfgWSe3hybxq8SW3/tkqt4+53O+GF+QIJP03jgFQKHyuREy0Mqm5WNAU1iYt6yv9sqAiK3kHLV2zuI60uZuooPD6qanSRNa000H8=",
@@ -60661,7 +60662,37 @@
         "url": "M71bB456O0XMSPJI1eNHga2QIr8qTudfl1CGoJqFXas="
       },
       {
+        "domain_id": "autoembed",
+        "sub": "on",
+        "url": "vvhvClf6usg0iMdj75nHMsgwKCs5f+SO4izqE4EbSto="
+      },
+      {
+        "domain_id": "vidstorm",
+        "sub": "on",
+        "url": "HmmwH3piMEasplD8CmFU8g=="
+      },
+      {
         "domain_id": "bingeapi",
+        "sub": "on",
+        "url": "NRo9mRn+k6KdRXF6kzuHUp0Ibp2Es3BTtu57Z/y6Lq4="
+      },
+      {
+        "domain_id": "viduki",
+        "sub": "on",
+        "url": "q+YaX5HXHHCsEN1iicrVMdSRiul7/7KD6UmjfjARE5c="
+      },
+      {
+        "domain_id": "vidsrc",
+        "sub": "on",
+        "url": "DKwpGtTbNXV3qoASPniqakV+cV595f8cXI3hVP/ILRY="
+      },
+      {
+        "domain_id": "vidfast",
+        "sub": "on",
+        "url": "HmmwH3piMEasplD8CmFU8g=="
+      },
+      {
+        "domain_id": "cinesrc",
         "sub": "on",
         "url": "NRo9mRn+k6KdRXF6kzuHUp0Ibp2Es3BTtu57Z/y6Lq4="
       },
